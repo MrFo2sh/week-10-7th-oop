@@ -7,7 +7,7 @@ public class Program{
 
 
 
-        Vehicle v1 = new Vehicle("Buggy",2021);
+        Vehicle v1 = new Vehicle("Banana boat",2021);
         Vehicle c1 = new Car("toyota", 2020);
         Vehicle m1 = new Motorcycle("yamaha", 2020);
         Vehicle b1 = new Bicycle("trinx", 2020);
