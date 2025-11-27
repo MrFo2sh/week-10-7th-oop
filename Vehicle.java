@@ -11,9 +11,13 @@ public class Vehicle {
         System.out.println("Vehicle started.");
     }
 
-
     static void printVehicleInfo(Vehicle vehicle){
         System.out.println("Brand: "+ vehicle.brand + ", year: " + vehicle.year);
+    }
+
+    // New method for GUI display
+    static String getVehicleInfo(Vehicle vehicle){
+        return "Brand: " + vehicle.brand + ", year: " + vehicle.year;
     }
    
 }
